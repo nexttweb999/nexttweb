@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Next Web — Professional Website Design</title>
+  <meta name="description" content="Next Web — A team specialized in creating modern, responsive, and professional websites at affordable prices and high quality.">
+  <link rel="icon" type="image/png" href="Black White Modern  Simple Creative Studio Huge Logo.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#05060a;
+      --card:#0f1724;
+      --accent:#0ea5ff;
+      --muted:#94a3b8;
+      color-scheme: dark;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:Inter, sans-serif;
+      background:linear-gradient(180deg,var(--bg),#081125);
+      color:#e6eef8;
+      direction:ltr;
+      line-height:1.6;
+      overflow-x:hidden;
+      scroll-behavior:smooth;
+    }
+    .container{max-width:1150px;margin:0 auto;padding:28px}
+    header{position:sticky;top:10px;z-index:50;background:rgba(255,255,255,0.02);backdrop-filter:blur(8px);border-radius:14px;padding:12px 20px;display:flex;justify-content:space-between;align-items:center;animation:fadeDown .9s ease}
+    @keyframes fadeDown{from{opacity:0;transform:translateY(-15px)}to{opacity:1;transform:translateY(0)}}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo-img{width:48px;height:48px;border-radius:14px;object-fit:cover;box-shadow:0 0 8px rgba(14,165,255,0.4)}
+    h1{font-size:20px;margin:0;font-weight:700;letter-spacing:0.5px;color:#eaf3ff;}
+    nav a{color:var(--muted);text-decoration:none;margin:0 8px;padding:6px 10px;border-radius:8px;transition:.3s}
+    nav a:hover{color:var(--accent);background:rgba(14,165,255,0.05)}
+
+    .hero{text-align:center;margin-top:80px;animation:fadeIn .9s ease}
+    @keyframes fadeIn{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}
+    .hero h2{font-size:32px;margin-bottom:12px;line-height:1.4}
+    .hero p{color:var(--muted);max-width:700px;margin:0 auto;font-size:17px}
+    .btn{display:inline-block;margin-top:24px;background:linear-gradient(90deg,var(--accent),#3b82f6);color:#021124;padding:12px 24px;border-radius:12px;font-weight:700;text-decoration:none;box-shadow:0 0 15px rgba(14,165,255,0.3);transition:transform .3s ease}
+    .btn:hover{transform:scale(1.05)}
+
+    .about{margin-top:80px;text-align:center;animation:fadeIn .9s ease}
+    .about h3{font-size:26px;margin-bottom:10px;color:var(--accent)}
+    .about p{max-width:800px;margin:0 auto;color:var(--muted);font-size:17px}
+    .highlights{display:flex;flex-wrap:wrap;justify-content:center;gap:16px;margin-top:24px}
+    .highlight{background:var(--card);border-radius:14px;padding:16px 20px;min-width:240px;transition:.3s}
+    .highlight:hover{transform:translateY(-5px);box-shadow:0 0 15px rgba(14,165,255,0.25)}
+    .highlight strong{display:block;font-size:18px;color:var(--accent)}
+
+    .section{margin-top:70px}
+    .section h3{text-align:center;margin-bottom:20px}
+    .grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+      gap:16px;
+      justify-content:center;
+    }
+    .item{background:var(--card);border-radius:12px;overflow:hidden;cursor:pointer;transition:transform .3s ease,box-shadow .3s ease}
+    .item:hover{transform:scale(1.03);box-shadow:0 0 20px rgba(14,165,255,0.2)}
+    .item img{width:100%;height:180px;object-fit:cover}
+    .item .meta{padding:12px;text-align:center}
+    .item .meta strong{display:block;font-size:16px}
+    .item .meta small{color:var(--muted)}
+
+    .contact{text-align:center;margin-top:70px;animation:fadeIn .9s ease}
+    .contact p{color:var(--muted)}
+    .insta-btn{display:inline-flex;align-items:center;gap:8px;background:linear-gradient(90deg,var(--accent),#3b82f6);color:#021124;padding:12px 20px;border-radius:999px;font-weight:700;text-decoration:none;margin-top:25px;box-shadow:0 0 20px rgba(14,165,255,0.3);transition:transform .3s ease}
+    .insta-btn:hover{opacity:0.9;transform:scale(1.05)}
+    .insta-btn img{width:26px;height:26px}
+
+    footer{text-align:center;margin-top:60px;color:var(--muted);font-size:14px}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <img src="Black White Modern  Simple Creative Studio Huge Logo.jpg" alt="Next Web Logo" class="logo-img">
+        <h1>NEXT WEB</h1>
+      </div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#contact">Contact</a>
+        <a href="html.html">Arabe</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <h2>We are <span style="color:var(--accent)">Next Web</span> — crafting websites that impress and inspire</h2>
+      <p>We design modern, fast, and stunning websites that help your business grow online — at affordable prices and exceptional quality. Our goal is to make your digital presence strong and memorable.</p>
+      <a href="#portfolio" class="btn">View Our Work</a>
+    </section>
+
+    <section id="about" class="about">
+      <h3>About Us</h3>
+      <p>We’re a passionate team that creates professional websites with attention to every detail. At Next Web, we believe that a great website combines beauty, speed, and smooth user experience.</p>
+      <div class="highlights">
+        <div class="highlight">
+          <strong>Modern Design</strong>
+          <span>We provide stylish and fully responsive designs for all devices.</span>
+        </div>
+        <div class="highlight">
+          <strong>Affordable Prices</strong>
+          <span>High-quality results at reasonable rates for every project size.</span>
+        </div>
+        <div class="highlight">
+          <strong>Continuous Support</strong>
+          <span>We assist you from the first idea until your website goes live.</span>
+        </div>
+      </div>
+    </section>
+    
+    <section id="portfolio" class="section">
+      <h3>Our Work</h3>
+      <div class="grid">
+        <div class="item">
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1200&q=60&auto=format&fit=crop" alt="E-commerce Website">
+          <div class="meta">
+            <strong>E-commerce Website</strong>
+            <small>Elegant online store design with a seamless experience</small>
+          </div>
+        </div>
+        <div class="item">
+          <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?w=1200&q=60&auto=format&fit=crop" alt="Business Website">
+          <div class="meta">
+            <strong>Business Website</strong>
+            <small>Modern interface tailored for corporate use</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <h3>Contact Us</h3>
+      <p>Want your own professional website or landing page? 👇</p>
+      <a href="https://www.instagram.com/nexttweb/reels/" class="insta-btn" target="_blank">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" alt="Instagram"> Message us on Instagram
+      </a>
+    </section>
+  </div>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
